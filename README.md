@@ -1,6 +1,6 @@
 # Fitness App Microservices
 
-A production-oriented **Fitness Management System** built using **Spring Boot Microservices** and **Spring Cloud**, following modern cloud-native architecture principles. The project demonstrates how enterprise applications can be designed as independently deployable services with centralized configuration, service discovery, API gateway routing, and scalable RESTful APIs.
+A production-oriented **Fitness Management System** built using **Spring Boot Microservices** and **Spring Cloud**, following modern cloud-native architecture principles. The project demonstrates how enterprise applications can be designed as independently deployable services with centralized configuration, service discovery, API gateway routing, and scalable RESTful API.
 
 ---
 
