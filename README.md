@@ -13,7 +13,7 @@ This application adopts a **microservices architecture** to separate business fu
 ## Tech Stack
 
 ### Backend
-- Java 25
+- Java 26
 - Spring Boot
 - Spring Cloud
 - Spring Data JPA
